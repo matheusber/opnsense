@@ -1,6 +1,6 @@
 #!/bin/sh
 
-# Checks if there is repo.key, if not it generates one and creates a fingerprint for the package and update repository that may be generated later on
+# Edit the plugin and port config files to add the 1.98 version for Realtek kmod driver. Then copies the files to this repo folders
 
 . env.sh
 
